@@ -168,7 +168,7 @@ function renderTiles() {
     const exits = r.tr.filter(t => t.reason !== "rebalance").length;
     const ageMin = (Date.now() - last.t) / 60000;
     const hours = ((last.t - first.t) / 3600000);
-    const live = ageMin < 20;
+    const live = ageMin < 45;  // allows for 15-min sync + Pages cache
     c.innerHTML = `
       <div class="tile-head"><span class="swatch" style="background:${r.color}"></span><h2 style="margin:0">${r.name}</h2>
         <span class="badge"><span class="dot" style="background:${live ? "var(--good)" : "var(--text-secondary)"}"></span>${live ? "Running" : "Stopped"} · ${hours.toFixed(1)}h · ${r.eq.length} checks</span></div>
