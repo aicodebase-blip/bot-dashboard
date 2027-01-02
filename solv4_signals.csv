@@ -1028,3 +1028,7 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-02T14:06:20+00:00,QUBI,Eyhe9NfhCDxheQ92z9j88dmfBbrdcRC5h2amoQfhpump,1798898470,3.173e-06,0,1.406,skip,"pool $0, needs $20,000"
 2027-01-02T14:13:37+00:00,code,BE5eNqzhvqDsAnYVP885bVeqG4CVtvDH9XVY67nbpump,1798898914,6.282e-05,15306,0.900,skip,"price 0.90x, needs 1.0-2.0x"
 2027-01-02T14:22:38+00:00,GROKCADE,6tJh8FfGognvEbMKmgSPWguH3kFGxLnizSKdvKJApump,1798899455,4.682e-05,13254,1.499,skip,"pool $17,011, needs $20,000"
+2027-01-02T14:33:43+00:00,RYKER,9z7P7JiHgPr15ws3y3EZZCFRCntVzWdkZhghiM25pump,1798900115,1.056e-05,0,1.010,skip,"pool $0, needs $20,000"
+2027-01-02T14:43:47+00:00,MCF,2KDyNrp1WAuMZs4JwU5tti77tVrvzUYZT1QyF8xYpump,1798900717,5.57e-05,14158,0.928,skip,"price 0.93x, needs 1.0-2.0x"
+2027-01-02T14:44:48+00:00,COOCO,GGnPkGFXrnSigGPFBxjzCdPaqyQanewq4A7nQtHbpump,1798900777,3.139e-06,0,0.744,skip,"price 0.74x, needs 1.0-2.0x"
+2027-01-02T14:47:49+00:00,Koko,7qykUk7Ahr88S2yLehbvaT3CCKfmu76WUob7eWcQpump,1798900965,5.141e-05,13482,1.377,skip,"pool $16,273, needs $20,000"
