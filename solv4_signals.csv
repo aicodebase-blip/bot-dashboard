@@ -1027,3 +1027,4 @@ time,coin,mint,first_seen,first_price,pool_usd,mult,action,note
 2027-01-02T13:59:49+00:00,FRAG,HUSEj4A6HxLfBjGBqNFtVRgTjwFwj5VgDAnoc4iFfrag,1798898077,2.234e-05,9516,1.065,skip,"pool $9,844, needs $20,000"
 2027-01-02T14:06:20+00:00,QUBI,Eyhe9NfhCDxheQ92z9j88dmfBbrdcRC5h2amoQfhpump,1798898470,3.173e-06,0,1.406,skip,"pool $0, needs $20,000"
 2027-01-02T14:13:37+00:00,code,BE5eNqzhvqDsAnYVP885bVeqG4CVtvDH9XVY67nbpump,1798898914,6.282e-05,15306,0.900,skip,"price 0.90x, needs 1.0-2.0x"
+2027-01-02T14:22:38+00:00,GROKCADE,6tJh8FfGognvEbMKmgSPWguH3kFGxLnizSKdvKJApump,1798899455,4.682e-05,13254,1.499,skip,"pool $17,011, needs $20,000"
